@@ -1,6 +1,6 @@
 cask "guanlan" do
-  version "5.0.2"
-  sha256 "a3cb03d71e5184bd051dc3af9dec5c21d74631481db1e7fa6fcadb1c8ce24400"
+  version "5.1.0"
+  sha256 "fba0833a56f9b323b96ef9e74a803350d0c241b25dae13c87b14e6c9ae727b20"
 
   url "https://github.com/sunnyhot/guanlan-dashboard/releases/download/v#{version}/QiemanDashboard-#{version}.zip"
   name "Guanlan"
